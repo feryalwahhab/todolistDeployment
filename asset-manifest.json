@@ -1,21 +1,21 @@
 {
   "files": {
-    "main.css": "/feryalwahhab/todolistDeployment/static/css/main.48fbd86e.css",
-    "main.js": "/feryalwahhab/todolistDeployment/static/js/main.99843cf2.js",
-    "static/js/453.3e934a80.chunk.js": "/feryalwahhab/todolistDeployment/static/js/453.3e934a80.chunk.js",
-    "static/media/ReemKufiFun-SemiBold.ttf": "/feryalwahhab/todolistDeployment/static/media/ReemKufiFun-SemiBold.3c6e43a6ec10c9bcdbf0.ttf",
-    "static/media/ReemKufiFun-Medium.ttf": "/feryalwahhab/todolistDeployment/static/media/ReemKufiFun-Medium.2f96f8118906ee7f5c3e.ttf",
-    "static/media/ReemKufiFun-Bold.ttf": "/feryalwahhab/todolistDeployment/static/media/ReemKufiFun-Bold.e39133597d8e6731cf97.ttf",
-    "static/media/ReemKufiFun-Regular.ttf": "/feryalwahhab/todolistDeployment/static/media/ReemKufiFun-Regular.868080907d59c52bf998.ttf",
-    "static/media/ArefRuqaa-Bold.ttf": "/feryalwahhab/todolistDeployment/static/media/ArefRuqaa-Bold.ee6723c219a68c1b035d.ttf",
-    "static/media/ArefRuqaa-Regular.ttf": "/feryalwahhab/todolistDeployment/static/media/ArefRuqaa-Regular.fdfdeaaca6598fb506d1.ttf",
-    "index.html": "/feryalwahhab/todolistDeployment/index.html",
-    "main.48fbd86e.css.map": "/feryalwahhab/todolistDeployment/static/css/main.48fbd86e.css.map",
-    "main.99843cf2.js.map": "/feryalwahhab/todolistDeployment/static/js/main.99843cf2.js.map",
-    "453.3e934a80.chunk.js.map": "/feryalwahhab/todolistDeployment/static/js/453.3e934a80.chunk.js.map"
+    "main.css": "/todolistDeployment/static/css/main.74b0e57d.css",
+    "main.js": "/todolistDeployment/static/js/main.0b4415bc.js",
+    "static/js/453.3e934a80.chunk.js": "/todolistDeployment/static/js/453.3e934a80.chunk.js",
+    "static/media/ReemKufiFun-SemiBold.ttf": "/todolistDeployment/static/media/ReemKufiFun-SemiBold.3c6e43a6ec10c9bcdbf0.ttf",
+    "static/media/ReemKufiFun-Medium.ttf": "/todolistDeployment/static/media/ReemKufiFun-Medium.2f96f8118906ee7f5c3e.ttf",
+    "static/media/ReemKufiFun-Bold.ttf": "/todolistDeployment/static/media/ReemKufiFun-Bold.e39133597d8e6731cf97.ttf",
+    "static/media/ReemKufiFun-Regular.ttf": "/todolistDeployment/static/media/ReemKufiFun-Regular.868080907d59c52bf998.ttf",
+    "static/media/ArefRuqaa-Bold.ttf": "/todolistDeployment/static/media/ArefRuqaa-Bold.ee6723c219a68c1b035d.ttf",
+    "static/media/ArefRuqaa-Regular.ttf": "/todolistDeployment/static/media/ArefRuqaa-Regular.fdfdeaaca6598fb506d1.ttf",
+    "index.html": "/todolistDeployment/index.html",
+    "main.74b0e57d.css.map": "/todolistDeployment/static/css/main.74b0e57d.css.map",
+    "main.0b4415bc.js.map": "/todolistDeployment/static/js/main.0b4415bc.js.map",
+    "453.3e934a80.chunk.js.map": "/todolistDeployment/static/js/453.3e934a80.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.48fbd86e.css",
-    "static/js/main.99843cf2.js"
+    "static/css/main.74b0e57d.css",
+    "static/js/main.0b4415bc.js"
   ]
 }
