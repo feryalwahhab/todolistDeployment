@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/feryalwahhab/todolistDeployment/static/css/main.48fbd86e.css",
-    "main.js": "/feryalwahhab/todolistDeployment/static/js/main.2f12ac74.js",
+    "main.js": "/feryalwahhab/todolistDeployment/static/js/main.99843cf2.js",
     "static/js/453.3e934a80.chunk.js": "/feryalwahhab/todolistDeployment/static/js/453.3e934a80.chunk.js",
     "static/media/ReemKufiFun-SemiBold.ttf": "/feryalwahhab/todolistDeployment/static/media/ReemKufiFun-SemiBold.3c6e43a6ec10c9bcdbf0.ttf",
     "static/media/ReemKufiFun-Medium.ttf": "/feryalwahhab/todolistDeployment/static/media/ReemKufiFun-Medium.2f96f8118906ee7f5c3e.ttf",
@@ -11,11 +11,11 @@
     "static/media/ArefRuqaa-Regular.ttf": "/feryalwahhab/todolistDeployment/static/media/ArefRuqaa-Regular.fdfdeaaca6598fb506d1.ttf",
     "index.html": "/feryalwahhab/todolistDeployment/index.html",
     "main.48fbd86e.css.map": "/feryalwahhab/todolistDeployment/static/css/main.48fbd86e.css.map",
-    "main.2f12ac74.js.map": "/feryalwahhab/todolistDeployment/static/js/main.2f12ac74.js.map",
+    "main.99843cf2.js.map": "/feryalwahhab/todolistDeployment/static/js/main.99843cf2.js.map",
     "453.3e934a80.chunk.js.map": "/feryalwahhab/todolistDeployment/static/js/453.3e934a80.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.48fbd86e.css",
-    "static/js/main.2f12ac74.js"
+    "static/js/main.99843cf2.js"
   ]
 }
